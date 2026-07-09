@@ -9,7 +9,7 @@
 ## 📞 Контакты
 
 [![Email](https://img.shields.io/badge/-vnikodimov@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vnikodimov@gmail.com)
-[![Telegram](https://img.shields.io/badge/-@slava__p4vk-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/slava_p4vk)
+[![Telegram](https://img.shields.io/badge/-@slava__pavuk-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/slava_pavuk)
 
 ---
 
